@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0617_000.yaml, hash: 'sha256:c05023aee645745eb8876916f8245d7eca5e43ea5efbdfeef2c1200d8038c827'}
-  - {seq: 1, filename: KR6j0617_001.yaml, hash: 'sha256:051ca26deede0af1d5bcb7b00b5a90211b11d33c6ba59773c0bb09bdfc8a290f'}
+  - {seq: 1, filename: KR6j0617_001.yaml, hash: 'sha256:dff81322f0c1820872be259b0cbaef15863c71c9e6e23a7bdd95829ffbf71dba'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0617_001.markers.yaml, hash: 'sha256:fe9bdf7ee73f3508b3065ccbf96dc0c39a5906bb84895a77ee45d5c19e6686f0'}
+  - {seq: 0, role: markers, filename: assets/KR6j0617_000.markers.yaml, hash: 'sha256:fd731310ebbcd53329d92d9c73c2eb63251d807b960570b7ea2d4e4bbf9c65bb'}
+  - {seq: 1, role: markers, filename: assets/KR6j0617_001.markers.yaml, hash: 'sha256:7c7f92c6e7cf479d54afbc0f421d0a3e80ef9334f4049bd4c4086696b8bc8b9c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說俱枳羅陀羅尼經
   type: juan
   level: 1
-hash: sha256:23fa47771ceefb06496291cba01c6bdec3639cd36b560f275f77f7812f8925c5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5019a1dd5b123509cc0ed2959814dcc3ed95eb8be5c98006a9b774790fb996eb
